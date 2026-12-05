@@ -1,0 +1,48 @@
+#AWS(Amazon web services)
+
+AWS:
+It is a cloud computing platform.It offers online service such as storage,servers,databases,networkin,security,and aritifical intelligence.
+AWS IS PAY-AS -YOU-GO-PRICING MODEL.
+
+#CLOUD COMPUTING:
+It means storing,accessing,and processing data using the internet instead of depending only on your computer.
+EX:aws,google drive
+
+ADVANTAGES:
+:cost effective
+:global accessing
+:security
+:scalability
+
+#THREE MAIN CLOUD DEPLOYMENT
+:public cloud
+:private cloud
+:hybrid cloud
+
+#PUBLIC CLOUD:
+It means ,it shares infrastructure across multiple organizations over the internet.
+#PRIVATE CLOUD:
+It dedicates resources to a single organizations.
+#HYBRID CLOUD:
+It connects both data and apps can move between them.
+
+#THREE MAIN CLOUD COMPUTING SERVICES MODELS
+:IAAS
+:PAAS
+:SAAS
+
+:IAAS(Infrastructure as a service)
+:PAAS(Platform as a service)
+:SAAS(Software as a service)
+
+ IAAS:
+ Renting basic IT building blocks like virtual servers, storage, and networking over the internet.
+ Usage examples: Hosting custom virtual machines or building your own cloud network on platforms like Amazon Web Services (AWS), Microsoft Azure, or Google Cloud. 
+
+ PAAS:
+ A ready-made environment for building, testing, and running applications.
+ Usage examples: Deploying web apps or backend services using tools like AWS Elastic Beanstalk, Google App Engine, or Azure App Service
+
+ SAAS:
+ Complete, ready-to-use software applications delivered over the internet, usually in a web browser.
+ Usage examples: Everyday tools like Gmail, Google Workspace, Microsoft 365, Slack, or Zoom. 
